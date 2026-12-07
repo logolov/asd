@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Dialog</class>
+ <widget class="QDialog" name="Dialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>550</width>
+    <height>480</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>550</width>
+    <height>480</height>
+   </size>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>550</width>
+    <height>480</height>
+   </size>
+  </property>
+  <property name="font">
+   <font>
+    <pointsize>12</pointsize>
+   </font>
+  </property>
+  <property name="windowTitle">
+   <string>Новый автомобиль</string>
+  </property>
+  <widget class="QLabel" name="brand_editsdsd">
+   <property name="geometry">
+    <rect>
+     <x>131</x>
+     <y>86</y>
+     <width>101</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Марка*:</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="sdada">
+   <property name="geometry">
+    <rect>
+     <x>131</x>
+     <y>121</y>
+     <width>141</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Модель*:</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="year_lable">
+   <property name="geometry">
+    <rect>
+     <x>131</x>
+     <y>156</y>
+     <width>151</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Год выпуска:</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label">
+   <property name="geometry">
+    <rect>
+     <x>131</x>
+     <y>191</y>
+     <width>71</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Цена:</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_2">
+   <property name="geometry">
+    <rect>
+     <x>131</x>
+     <y>226</y>
+     <width>71</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>VIN:</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_3">
+   <property name="geometry">
+    <rect>
+     <x>131</x>
+     <y>261</y>
+     <width>171</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Описание:</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_4">
+   <property name="geometry">
+    <rect>
+     <x>131</x>
+     <y>296</y>
+     <width>101</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Статус:</string>
+   </property>
+  </widget>
+  <widget class="QSpinBox" name="year_spin">
+   <property name="geometry">
+    <rect>
+     <x>280</x>
+     <y>156</y>
+     <width>125</width>
+     <height>24</height>
+    </rect>
+   </property>
+   <property name="maximum">
+    <number>2026</number>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="brand_edit">
+   <property name="geometry">
+    <rect>
+     <x>230</x>
+     <y>86</y>
+     <width>175</width>
+     <height>24</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="model_edit">
+   <property name="geometry">
+    <rect>
+     <x>240</x>
+     <y>121</y>
+     <width>165</width>
+     <height>24</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QDoubleSpinBox" name="price_spin">
+   <property name="geometry">
+    <rect>
+     <x>200</x>
+     <y>188</y>
+     <width>205</width>
+     <height>30</height>
+    </rect>
+   </property>
+   <property name="suffix">
+    <string> ₽</string>
+   </property>
+   <property name="maximum">
+    <double>100000000.000000000000000</double>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="vin_edit">
+   <property name="geometry">
+    <rect>
+     <x>180</x>
+     <y>226</y>
+     <width>225</width>
+     <height>24</height>
+    </rect>
+   </property>
+   <property name="maxLength">
+    <number>17</number>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="desc_edit">
+   <property name="geometry">
+    <rect>
+     <x>252</x>
+     <y>255</y>
+     <width>153</width>
+     <height>31</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QWidget" name="">
+   <property name="geometry">
+    <rect>
+     <x>130</x>
+     <y>340</y>
+     <width>308</width>
+     <height>102</height>
+    </rect>
+   </property>
+   <layout class="QHBoxLayout" name="horizontalLayout">
+    <item>
+     <widget class="QPushButton" name="btn_save">
+      <property name="enabled">
+       <bool>true</bool>
+      </property>
+      <property name="minimumSize">
+       <size>
+        <width>120</width>
+        <height>0</height>
+       </size>
+      </property>
+      <property name="sizeIncrement">
+       <size>
+        <width>100</width>
+        <height>40</height>
+       </size>
+      </property>
+      <property name="baseSize">
+       <size>
+        <width>100</width>
+        <height>0</height>
+       </size>
+      </property>
+      <property name="text">
+       <string>Сохранить</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QPushButton" name="btn_cancel">
+      <property name="minimumSize">
+       <size>
+        <width>100</width>
+        <height>0</height>
+       </size>
+      </property>
+      <property name="text">
+       <string>Отмена</string>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QComboBox" name="status_combo">
+   <property name="geometry">
+    <rect>
+     <x>220</x>
+     <y>292</y>
+     <width>184</width>
+     <height>31</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>11</pointsize>
+    </font>
+   </property>
+   <item>
+    <property name="text">
+     <string>В наличии</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Продан</string>
+    </property>
+   </item>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

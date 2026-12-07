@@ -1,0 +1,4 @@
+PyQt5
+SQLAlchemy
+psycopg2-binary
+openpyxl
